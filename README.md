@@ -28,7 +28,7 @@ Architected a highly scalable social platform featuring low-latency video/voice 
 #### [WhiteBot — Enterprise Telegram Automation](https://github.com/Tammam-Alhamed/whitebot)
 An advanced, asynchronous Python/Aiogram bot built to fully automate digital commerce workflows, handle dynamic subscription management, and generate daily PDF business analytics reports.
 
-#### [UPredicBot — Web3 Automated Trading & Sniper Engine](https://github.com/Tammam-Alhamed/UPredicBot)
+#### [Web3 Automated Trading & Sniper Engine](https://github.com/Tammam-Alhamed/UPredicBot)
 A high-frequency algorithmic trading bot interacting directly with Web3 APIs and smart contracts to automate trading strategies and execute rapid market positions in decentralized prediction markets.
 
 #### [Full-Stack E-Commerce Architecture](https://github.com/Tammam-Alhamed/e-commerce-flutter)
